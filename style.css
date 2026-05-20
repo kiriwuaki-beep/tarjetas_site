@@ -1,0 +1,129 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    padding:30px;
+}
+
+/* BOTONES */
+
+.filters{
+    margin-bottom:25px;
+}
+
+.filter-btn{
+    padding:10px 18px;
+    border-radius:25px;
+    border:1px solid #ccc;
+    background:white;
+    cursor:pointer;
+    margin-right:10px;
+    transition:0.3s;
+}
+
+.filter-btn:hover{
+    background:#e8f0fe;
+}
+
+.filter-btn.active{
+    background:#dbeafe;
+    border-color:#60a5fa;
+}
+
+/* TARJETAS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    border-left:6px solid #22c55e;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.title-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.icon{
+    width:50px;
+    height:50px;
+    border-radius:14px;
+    background:#d1fae5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    font-size:22px;
+}
+
+.tags{
+    display:flex;
+    gap:10px;
+}
+
+.tag{
+    background:#ecfccb;
+    color:#365314;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+.description{
+    color:#555;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.info-box{
+    background:#f3f4f6;
+    padding:18px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.info-box ul{
+    padding-left:20px;
+}
+
+.footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.platforms{
+    color:#777;
+    font-size:14px;
+}
+
+.download-btn{
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+.download-btn:hover{
+    opacity:0.9;
+}
+
+.hidden{
+    display:none;
+}

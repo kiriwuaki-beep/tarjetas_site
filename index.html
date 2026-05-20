@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicaciones Educativas</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BOTONES FILTRO -->
+    <div class="filters">
+        <button class="filter-btn active" onclick="filterCards('all', event)">
+            Todas
+        </button>
+
+        <button class="filter-btn" onclick="filterCards('interactivo', event)">
+            Interactivo
+        </button>
+
+        <button class="filter-btn" onclick="filterCards('video', event)">
+            Video
+        </button>
+
+        <button class="filter-btn" onclick="filterCards('diseno', event)">
+            Diseño
+        </button>
+    </div>
+
+    <!-- CONTENEDOR TARJETAS -->
+    <div class="cards">
+
+        <!-- TARJETA 1 -->
+        <div class="card" data-category="diseno">
+            <div class="card-header">
+                <div class="title-area">
+                    <div class="icon">C</div>
+                    <h2>CANVA</h2>
+                </div>
+
+                <div class="tags">
+                    <div class="tag">Diseño</div>
+                </div>
+            </div>
+
+            <p class="description">
+                Plantillas prediseñadas, edición de imágenes y video, animaciones, inteligencia artificial.
+            </p>
+
+            <div class="info-box">
+                <strong>Forma de uso:</strong>
+                <ul>
+                    <li>Crear materiales didácticos</li>
+                    <li>Presentaciones interactivas</li>
+                    <li>Infografías</li>
+                    <li>Actividades visuales</li>
+                    <li>Recursos interactivos</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <div class="platforms">
+                    Windows · Mac · Linux . Android . iOS
+                </div>
+                <a class="download-btn"
+                href="https://www.canva.com/"
+                target="_blank">
+
+                    Abrir
+                </a>
+            </div>
+        </div>
+
+        <!-- TARJETA 2 -->
+        <div class="card" data-category="interactivo">
+            <div class="card-header">
+                <div class="title-area">
+                    <div class="icon">G</div>
+                    <h2>Gemini</h2>
+                </div>
+
+                <div class="tags">
+                    <div class="tag">Interactivo</div>
+                </div>
+            </div>
+
+            <p class="description">
+                Apoyo en investigaciones, redacción de documentos, generación de ideas, creación de materiales educativos, tutorías virtuales y resolución de dudas académicas.
+            </p>
+
+            <div class="info-box">
+                <strong>Forma de uso:</strong>
+                <ul>
+                    <li>Análisis de documentos</li>
+                    <li>Generar imágenes</li>
+                    <li>Generar contenido digital</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <div class="platforms">
+                    Windows · Mac · Linux . Android . iOS
+                </div>
+
+                <a class="download-btn"
+                href="https://gemini.google.com/"
+                target="_blank">
+
+                    Abrir
+                </a>
+            </div>
+        </div>
+
+        <!-- TARJETA 3 -->
+        <div class="card" data-category="diseno">
+            <div class="card-header">
+                <div class="title-area">
+                    <div class="icon">N</div>
+                    <h2>NotebookLM</h2>
+                </div>
+
+                <div class="tags">
+                    <div class="tag">Diseño</div>
+                </div>
+            </div>
+
+            <p class="description">
+                Inteligencia artificial generativa y herramienta de organización e investigación académica. También se clasifica como asistente de estudio y productividad.
+            </p>
+
+            <div class="info-box">
+                <strong>Uso educativo:</strong>
+                <ul>
+                    <li>Análisis de lecturas</li>
+                    <li>Organización de apuntes</li>
+                    <li>Elaboración de guías de estudio</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <div class="platforms">
+                    Windows · Mac · Linux . Android . iOS
+                </div>
+
+                <a class="download-btn"
+                href="https://notebooklm.google/"
+                target="_blank">
+
+                    Abrir
+                </a>
+            </div>
+        </div>
+    
+
+    <!-- TARJETA 4 -->
+        <div class="card" data-category="video">
+            <div class="card-header">
+                <div class="title-area">
+                    <div class="icon">Y</div>
+                    <h2>YouTube</h2>
+                </div>
+
+                <div class="tags">
+                    <div class="tag">Video</div>
+                </div>
+            </div>
+
+            <p class="description">
+                Plataforma digital que sirve para ver, compartir, transmitir y publicar videos sobre diferentes temas como educación, entretenimiento, noticias, tecnología, música y tutoriales.
+            </p>
+
+            <div class="info-box">
+                <strong>Forma de uso:</strong>
+                <ul>
+                    <li>Tutoriales</li>
+                    <li>Clases virtuales</li>
+                    <li>Conferencias</li>
+                    <li>Cursos en línea</li>
+                    <li>Transmisiones educativas</li>
+                    <li>Acceso a contenido académico audiovisual</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <div class="platforms">
+                    Windows · Mac · Linux . Android . iOS
+                </div>
+
+                <a class="download-btn"
+                href="https://www.youtube.com/"
+                target="_blank">
+
+                    Abrir
+                </a>
+            </div>
+        </div>
+
+<!-- TARJETA 5 -->
+        <div class="card" data-category="interactivo">
+            <div class="card-header">
+                <div class="title-area">
+                    <div class="icon">S</div>
+                    <h2>Google Sites</h2>
+                </div>
+
+                <div class="tags">
+                    <div class="tag">Interactivo</div>
+                </div>
+            </div>
+
+            <p class="description">
+                Es una herramienta de Google que sirve para crear sitios web de manera sencilla sin necesidad de programar. Permite diseñar páginas informativas, portafolios, sitios educativos, proyectos colaborativos e intranets.
+            </p>
+
+            <div class="info-box">
+                <strong>Forma de uso:</strong>
+                <ul>
+                    <li>Aulas virtuales</li>
+                    <li>Portafolios digitales</li>
+                    <li>Sitios de proyectos</li>
+                    <li>Repositorios de materiales educativos</li>
+                    <li>Páginas informativas para estudiantes y docentes.</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <div class="platforms">
+                    Windows · Mac · Linux . Android . iOS
+                </div>
+
+                <a class="download-btn"
+                href="https://sites.google.com/"
+                target="_blank">
+
+                    Abrir
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
